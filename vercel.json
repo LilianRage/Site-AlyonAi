@@ -1,4 +1,7 @@
 {
   "outputDirectory": "build",
+  "redirects": [
+    { "source": "/qr-plaquette", "destination": "https://www.alyon.ai/", "permanent": false }
+  ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
